@@ -31,6 +31,24 @@
 | 2026-12-01 | 데이터베이스 | [낙관적 락과 비관적 락](questions/database-optimistic-pessimistic-lock.md) |
 | 2026-12-02 | Java | [Java의 값에 의한 전달](questions/java-pass-by-value.md) |
 | 2026-12-03 | 데이터베이스 | [LEFT JOIN에서 ON과 WHERE](questions/database-left-join-on-where.md) |
+| 2026-12-07 | Java | [제네릭과 타입 소거](questions/java-generics-type-erasure.md) |
+| 2026-12-08 | 데이터베이스 | [트랜잭션의 ACID](questions/database-acid.md) |
+| 2026-12-09 | Java | [인터페이스와 추상 클래스](questions/java-interface-vs-abstract-class.md) |
+| 2026-12-10 | 데이터베이스 | [커버링 인덱스](questions/database-covering-index.md) |
+| 2026-12-11 | Java | [오버로딩과 오버라이딩](questions/java-overloading-overriding.md) |
+| 2026-12-14 | 데이터베이스 | [OFFSET 페이지네이션과 커서 페이지네이션](questions/database-offset-cursor-pagination.md) |
+| 2026-12-15 | Java | [static 필드와 메서드](questions/java-static-keyword.md) |
+| 2026-12-16 | 데이터베이스 | [인덱스가 있는데도 사용되지 않는 경우](questions/database-index-not-used.md) |
+| 2026-12-17 | Java | [Optional을 올바르게 쓰는 법](questions/java-optional.md) |
+| 2026-12-18 | 데이터베이스 | [WHERE와 HAVING의 차이](questions/database-where-vs-having.md) |
+| 2026-12-21 | Java | [스트림의 지연 연산](questions/java-stream-lazy-evaluation.md) |
+| 2026-12-22 | 데이터베이스 | [MVCC와 읽기·쓰기의 공존](questions/database-mvcc.md) |
+| 2026-12-23 | Java | [volatile과 메모리 가시성](questions/java-volatile-visibility.md) |
+| 2026-12-24 | 데이터베이스 | [DELETE, TRUNCATE, DROP의 차이](questions/database-delete-truncate-drop.md) |
+| 2026-12-28 | Java | [HashMap과 ConcurrentHashMap](questions/java-concurrent-hashmap.md) |
+| 2026-12-29 | 데이터베이스 | [읽기 복제본과 복제 지연](questions/database-replication-lag.md) |
+| 2026-12-30 | Java | [try-with-resources로 자원 닫기](questions/java-try-with-resources.md) |
+| 2026-12-31 | 데이터베이스 | [SQL 인젝션과 PreparedStatement](questions/database-sql-injection-prepared-statement.md) |
 
 ## 파일 구성
 
