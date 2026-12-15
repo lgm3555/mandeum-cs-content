@@ -7,6 +7,12 @@ title: HashMap과 ConcurrentHashMap
 ## 질문
 여러 스레드가 하나의 HashMap에 동시에 값을 넣으면 어떤 문제가 생길 수 있나요? ConcurrentHashMap으로 바꾸면 모든 동시성 문제가 해결될까요?
 
+## 퀴즈
+1. ConcurrentHashMap으로 바꾸기만 하면 get 후 put을 나눠 써도 항상 원자적으로 처리된다
+2. ConcurrentHashMap은 맵 전체에 단일 락을 걸어 모든 읽기와 쓰기를 한 스레드씩 순차 실행한다
+3. ConcurrentHashMap은 개별 연산만 안전하므로 get+put 같은 복합 갱신은 merge·compute 같은 원자적 메서드를 써야 한다
+정답: 3
+
 ## 정답
 `HashMap`은 여러 스레드의 동시 수정을 고려하지 않았습니다. 동시에 `put`하면 한쪽의 값이 사라지거나, 크기 정보가 틀어지거나, 내부 구조가 망가져 조회 결과를 믿을 수 없게 됩니다.
 
